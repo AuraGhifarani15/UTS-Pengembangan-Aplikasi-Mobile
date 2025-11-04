@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFD6E8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvHello"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Halo, Mau Pesan Apa?"
+            android:textSize="18sp"
+            android:textColor="#4B0082"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Menu 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Iga Bakar"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihIgaBakar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Batagor"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihBatagor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Nasi Goreng Seafood"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihNasiGoreng"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 4 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Sate Ayam Madura"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihSateAyam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 5 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Mie Ayam Bakso"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihMieAyam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 6 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Ayam Geprek Sambal Bawang"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihAyamGeprek"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 7 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Bakso Urat Jumbo"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihBaksoJumbo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 8 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Nasi Ayam Penyet"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihAyamPenyet"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 9 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Nasi Campur Bali"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihNasiCampur"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Menu 10 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Soto Betawi"
+                android:textSize="16sp"
+                android:textColor="#4B0082"/>
+
+            <Button
+                android:id="@+id/btnPilihSotoBetawi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH"
+                android:backgroundTint="#FF69B4"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

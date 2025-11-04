@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">PemesananMakanan</string>
+    <string name="title_activity_sign_up">SignUpActivity</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_register">RegisterActivity</string>
+    <string name="title_activity_food_menu">FoodMenuActivity</string>
+    <string name="title_activity_order">OrderActivity</string>
+    <string name="title_activity_address">AddressActivity</string>
+    <string name="title_activity_confirmation">ConfirmationActivity</string>
+    <string name="title_activity_main1">MainActivity1</string>
+</resources>
